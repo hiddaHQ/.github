@@ -1,6 +1,5 @@
 ![Hidda Technologies](assets/banner.png)
 
-# Hidda Technologies
 
 **Building software. Solving real problems. Creating what's next.**
 
