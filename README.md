@@ -1,5 +1,4 @@
-
-
+![Hidda Technologies banner](profile/assets/banner.png)
 
 # Hidda Technologies
 
